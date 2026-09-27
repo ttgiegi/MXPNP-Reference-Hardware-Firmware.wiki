@@ -23,8 +23,9 @@ The lightweight collection includes `config.txt` plus two prebuilt firmware bina
 
 - [Smoothieboard hardware reference](https://github.com/Smoothieware/Smoothieboard)
 - [Smoothieware firmware and configuration reference](https://github.com/Smoothieware/Smoothieware)
+- [BTT SKR V1.3 and V1.4 reference](https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3)
 
-Use the upstream repositories above for broader Smoothieboard design and Smoothieware firmware/configuration reference. Their source packages are not intended to be copied into this MXPNP archive.
+Use the upstream repositories above for broader Smoothieboard design, Smoothieware firmware/configuration, and BTT SKR V1.3/V1.4 reference. Their source packages are not intended to be copied into this MXPNP archive.
 
 ## Files
 
