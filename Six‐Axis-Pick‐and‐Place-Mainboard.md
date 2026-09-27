@@ -4,42 +4,49 @@
 
 ## Overview
 
-This archived collection is named `萌新的六轴贴片机主板` (six-axis pick-and-place mainboard). It contains a custom MX-PNP PCB project and a Marlin firmware tree configured for `BOARD_MX_PNP_6AXIS`.
+This archived MXPNP six-axis controller-board collection is retained as a legacy reference. The planned public release is the lightweight `Marlin_6Axis` collection only.
 
 ## Status
 
 - `LEGACY`
 - Recent test or deployment status: unknown.
 
-## Historical Context
-
-The directory name identifies this as a six-axis MXPNP board collection. The available material does not establish its adoption date, production use, or the design that replaced it.
-
 ## Hardware
 
-The `MX-6轴主板/硬件/` directory contains PCB, schematic, project, and library source/reference files, plus an HTML PCB export. A usage document and a `FLY_D5.pdf` reference file are also present in the collection.
+The design release is limited to a schematic PDF and Gerber manufacturing outputs. Original CAD source files and third-party hardware reference packages are not part of the planned MXPNP archive.
 
-## Firmware
+## Firmware and Configuration
 
-`MX-6轴主板/6轴/MX_6AXIS/` contains a Marlin 2.1 source tree. Its PlatformIO configuration selects the `STM32F103VE` environment and the Marlin configuration selects `BOARD_MX_PNP_6AXIS`. The collection also includes `Marlin-2.1.2.5.zip` and `MKS-Robin-Nano-V2.X-master.zip`.
+The lightweight collection includes a `Marlin.zip` archive as legacy firmware/reference material. Users must independently review and validate firmware and configuration against their own hardware before use.
+
+## External References
+
+- [Marlin firmware source](https://github.com/MarlinFirmware/Marlin)
+- [Marlin example configurations](https://github.com/MarlinFirmware/Configurations)
+- [MKS Robin Nano V2.X hardware and firmware reference](https://github.com/makerbase-mks/MKS-Robin-Nano-V2.X)
+- [MKS Robin Nano Marlin 2.0 firmware reference](https://github.com/makerbase-mks/Mks-Robin-Nano-Marlin2.0-Firmware)
+
+Use the upstream repositories above for broader firmware, configuration, and controller-board reference. Their source packages are not intended to be copied into this MXPNP archive.
 
 ## Files
 
-Expected repository path: `hardware/萌新的六轴贴片机主板/`
+Planned repository path: `hardware/Marlin_6Axis/`
 
-Currently available locally:
+Artifacts in the lightweight collection:
 
-- PCB, schematic, project, and library source/reference files
-- HTML PCB export
-- Marlin firmware source and archived source packages
-- Usage document and PDF reference material
-
-Gerber, drill, BOM, and pick-and-place files were not identified during the initial review.
+- `萌新的六轴贴片机主板使用说明.docx`
+- `Gerber.zip`
+- `Marlin.zip`
+- `Schematic Prints.pdf`
 
 ## Known Limitations
 
-The archive does not provide a recent verification record, manufacturing validation, or a compatibility statement for current MXPNP hardware or software.
+This archive does not provide a recent verification record, manufacturing validation, or a compatibility statement with current MXPNP hardware or software. Electrical details, firmware selection, and configuration values must be independently checked before use.
+
+## Contact
+
+For uncertain or archive-specific information, contact `1025971921@qq.com`.
 
 ## Current Status
 
-Retained as a legacy reference. Whether it is superseded by a particular later design is not established by the material reviewed.
+Retained as a legacy reference.
