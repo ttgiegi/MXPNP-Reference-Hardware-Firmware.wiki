@@ -6,9 +6,9 @@ This Wiki documents the historical context and status of archived MXPNP hardware
 
 | Project | Type | Status | Description | Repository path |
 | --- | --- | --- | --- | --- |
-| [Six-Axis Pick-and-Place Mainboard](Six-Axis-Pick-and-Place-Mainboard) | Custom controller-board and firmware collection | `LEGACY` | Custom MX-PNP PCB project with a Marlin 2.1 firmware tree. | `hardware/萌新的六轴贴片机主板/` |
-| [Nine-Axis Pick-and-Place Mainboard](Nine-Axis-Pick-and-Place-Mainboard) | Custom controller-board and reference/firmware collection | `LEGACY` | Custom MX-PNP PCB project archived with MKS Monster8 material. | `hardware/萌新的九轴贴片机主板/` |
-| [Smoothieware Control Board](Smoothieware-Control-Board) | Controller-board configuration and reference collection | `LEGACY` | Smoothieware configuration and binaries with Smoothieboard and SKR reference material. | `hardware/smoothieware控制板/` |
+| [Six-Axis Pick-and-Place Mainboard](https://github.com/ttgiegi/MXPNP-Reference-Hardware-Firmware/wiki/Six%E2%80%90Axis-Pick%E2%80%90and%E2%80%90Place-Mainboard) | Custom controller-board and firmware collection | `LEGACY` | Custom MX-PNP PCB project with a Marlin 2.1 firmware tree. | `hardware/萌新的六轴贴片机主板/` |
+| [Nine-Axis Pick-and-Place Mainboard](https://github.com/ttgiegi/MXPNP-Reference-Hardware-Firmware/wiki/Nine%E2%80%90Axis-Pick%E2%80%90and%E2%80%90Place-Mainboard) | Custom controller-board and reference/firmware collection | `LEGACY` | Custom MX-PNP PCB project archived with MKS Monster8 material. | `hardware/萌新的九轴贴片机主板/` |
+| [Smoothieware Control Board](https://github.com/ttgiegi/MXPNP-Reference-Hardware-Firmware/wiki/Smoothieware-Control-Board) | Controller-board configuration and reference collection | `LEGACY` | Smoothieware configuration and binaries with Smoothieboard and SKR reference material. | `hardware/smoothieware控制板/` |
 
 ## Repository Structure
 
