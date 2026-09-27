@@ -4,43 +4,50 @@
 
 ## Overview
 
-This archived collection is named `萌新的九轴贴片机主板` (nine-axis pick-and-place mainboard). It contains a custom MX-PNP PCB project and reference material for MKS Monster8 and BTT SKR V1.4 boards.
+This archived MXPNP nine-axis controller-board design is retained as a legacy reference. The planned public release is the lightweight `hardware/Marlin_9-Axis/` collection only.
 
 ## Status
 
 - `LEGACY`
-- Recent test or deployment status: unknown.
-
-## Historical Context
-
-The directory name identifies this as a nine-axis MXPNP board collection. The material does not document its adoption date, production use, or its relationship to a later MXPNP design.
+- `UNTESTED`
+- The design was completed but was not manufactured or physically validated.
 
 ## Hardware
 
-`MX-PNP/` contains PCB, schematic, project, and library source/reference files, an HTML PCB export, and a design-rule-check HTML report. The MKS Monster8 package includes its own V1.0 and V2.0 hardware revision material; its included hardware notes list revisions from V1.0_002 through V2.0_003. The relationship between that third-party board package and the custom MX-PNP PCB project is not documented.
+The planned release is limited to a schematic PDF and Gerber manufacturing output. Original CAD source files and third-party controller-board packages are not part of the planned MXPNP archive.
 
-## Firmware
+## Firmware and Configuration
 
-The MKS Monster8 package includes Marlin 2.0.x material, Klipper configuration material, firmware binaries, and DFU upload tooling. The included MKS README identifies these as MKS-provided Marlin/Klipper resources; they should retain their upstream notices and license information.
+The design is based on Marlin. No firmware build or board-specific configuration is provided, because this board was not manufactured and validated. Anyone using this reference must independently verify the electrical design and interfaces, then create, build, and validate the required firmware configuration for their own hardware.
+
+## External References
+
+- [Marlin firmware source](https://github.com/MarlinFirmware/Marlin)
+- [Marlin example configurations](https://github.com/MarlinFirmware/Configurations)
+- [MKS Monster8 hardware and firmware reference](https://github.com/makerbase-mks/MKS-Monster8)
+- [BigTreeTech GitHub organization](https://github.com/bigtreetech)
+
+The MKS Monster8 and BTT SKR material found in the old local collection is third-party reference material. It is not included in the planned public MXPNP archive and does not establish compatibility with this custom board.
 
 ## Files
 
-Expected repository path: `hardware/萌新的九轴贴片机主板/`
+Planned repository path: `hardware/Marlin_9-Axis/`
 
-Currently available locally:
+Artifacts in the lightweight collection:
 
-- PCB, schematic, project, and library source/reference files
-- HTML PCB export and design-rule-check report
-- MKS Monster8 hardware PDFs, CAD/reference files, revision notes, and STL files
-- Marlin and Klipper firmware/configuration material, binaries, and DFU tooling
-- BTT SKR V1.4 reference PDFs, STEP file, and pinout material
+- `MX-PNP/Schematic Prints.pdf`
+- `MX-PNP/Gerber.zip`
 
-Gerber, drill, BOM, and pick-and-place files for the custom MX-PNP PCB were not identified during the initial review.
+No firmware, firmware configuration, BOM, pick-and-place data, or original CAD source files are planned for this release.
 
 ## Known Limitations
 
-No recent verification record or compatibility statement with current MXPNP hardware or software was found. The presence of third-party MKS and BTT material does not establish that the custom board was derived from, compatible with, or supported by those products.
+There is no manufacturing validation, test record, or compatibility statement with current MXPNP hardware or software. Electrical details, component selection, manufacturing outputs, and firmware configuration must be independently checked before use.
+
+## Contact
+
+For uncertain or archive-specific information, contact `1025971921@qq.com`.
 
 ## Current Status
 
-Retained as a legacy reference. A specific successor design is unknown.
+Retained as an untested legacy reference.
