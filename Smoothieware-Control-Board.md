@@ -4,7 +4,7 @@
 
 ## Overview
 
-This archived MXPNP controller-board design is based on the NXP LPC1768 MCU. It is retained as a legacy reference.
+This archived MXPNP controller-board design is based on the NXP LPC1768 MCU. The planned public release is the lightweight `smoothieware_MainController` collection only.
 
 ## Status
 
@@ -13,27 +13,29 @@ This archived MXPNP controller-board design is based on the NXP LPC1768 MCU. It 
 
 ## Hardware
 
-The intended public release for this design is limited to the schematic and Gerber files. Third-party reference source packages are not intended to be included as repository content.
+The design release is limited to a schematic PDF and Gerber manufacturing outputs. Original CAD source files and third-party hardware reference packages are not part of the planned MXPNP archive.
 
 ## Firmware and Configuration
 
-Smoothieware firmware and configuration should be referenced from the upstream project below. Users must independently review the firmware and configuration for their own hardware before use.
+The lightweight collection includes `config.txt` plus two prebuilt firmware binaries as legacy reference material. Users must independently review the firmware and configuration for their own hardware before use.
 
 ## External References
 
 - [Smoothieboard hardware reference](https://github.com/Smoothieware/Smoothieboard)
 - [Smoothieware firmware and configuration reference](https://github.com/Smoothieware/Smoothieware)
 
-The local working tree currently contains reference material from these upstream projects. It is provided here as a pointer only and is not planned for publication in this MXPNP archive.
+Use the upstream repositories above for broader Smoothieboard design and Smoothieware firmware/configuration reference. Their source packages are not intended to be copied into this MXPNP archive.
 
 ## Files
 
-Expected repository path when the design files are published: `hardware/smoothieware控制板/`
+Planned repository path: `hardware/smoothieware控制板/smoothieware_MainController/`
 
-Planned MXPNP archive artifacts:
+Artifacts in the lightweight collection:
 
-- Schematic
-- Gerber files
+- `Schematic Prints.pdf`
+- `Smoothieware Control Board.zip`, containing Gerber manufacturing outputs
+- `config.txt`
+- `firmware.bin` and `firmware-2021-02-15-PAXIS-5.bin`
 
 ## Known Limitations
 
