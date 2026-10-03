@@ -8,9 +8,9 @@ This motion controller has been verified in actual operation on an MXPNP 1.0 mec
 
 The released PCB reference includes the MXPNP Marlin motion-controller and MXPNP v1.0 toolhead manufacturing material, including Gerber outputs and schematic-print PDFs.
 
-- [MXPNP Marlin v1.0 PCB materials](https://github.com/ttgiegi/MXPNP-Reference-Hardware-Firmware/tree/main/hardware/MXPNP_Marlin_v1.0_pcbs)
-- [Motion controller files](https://github.com/ttgiegi/MXPNP-Reference-Hardware-Firmware/tree/main/hardware/MXPNP_Marlin_v1.0_pcbs/MXPNP_Marlin_MotionController)
-- [MXPNP v1.0 toolhead files](https://github.com/ttgiegi/MXPNP-Reference-Hardware-Firmware/tree/main/hardware/MXPNP_Marlin_v1.0_pcbs/MXPNP_V1.0_ToolHead)
+- [MXPNP Marlin v1.0 PCB materials](https://github.com/ttgiegi/MXPNP-Reference-Hardware-Firmware/tree/main/hardware/MXPNP_Marlin_v1.0)
+- [Motion controller files](https://github.com/ttgiegi/MXPNP-Reference-Hardware-Firmware/tree/main/hardware/MXPNP_Marlin_v1.0/MXPNP_Marlin_MotionController)
+- [MXPNP v1.0 toolhead files](https://github.com/ttgiegi/MXPNP-Reference-Hardware-Firmware/tree/main/hardware/MXPNP_Marlin_v1.0/MXPNP_V1.0_ToolHead)
 
 ## Firmware
 
