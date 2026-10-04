@@ -1,5 +1,14 @@
 # MXPNP Legacy Hardware & Firmware
 
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ttgiegi/MXPNP-Reference-Hardware-Firmware/raw/main/branding/c02/mxpnp-white.svg">
+    <img src="https://github.com/ttgiegi/MXPNP-Reference-Hardware-Firmware/raw/main/branding/c02/mxpnp.svg" alt="MXPNP — by MX TECH / 萌新科技" width="480">
+  </picture>
+</p>
+
+[Official C02 SVG assets](https://github.com/ttgiegi/MXPNP-Reference-Hardware-Firmware/tree/main/branding/c02)
+
 This Wiki documents the historical context and status of archived MXPNP hardware and firmware collections. The repository is a reference archive, not the current MXPNP project.
 
 ## Archived Projects
